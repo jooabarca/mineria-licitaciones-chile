@@ -11037,7 +11037,7 @@
 9721363,43738753,72131702,Construcción de obras civiles,1.0,7,,
 9721617,43739904,76111501,Servicios de limpieza de edificios,1.0,2,1619725,18000000.0
 9722402,43743226,26111711,Baterías de litio,1.0,10,1321253,25160000.0
-9723436,43748402,20102306,Vehículos de plataforma elevada o ascensores pantográficos,1.0,1,,
+9723436,43748402,20102306,Vehículos de plataforma elevada o ascensores pantográficos,1.0,1,1286683,88991597.0
 9723810,43750133,22101613,Aplanadoras calentadoras de la superficie de la carretera,1.0,3,,
 9723810,43750134,22101522,Empujadoras de cadenas,1.0,2,,
 9723810,43750135,20102102,Perforadoras rotativas hidráulicas,1.0,2,,
@@ -11402,7 +11402,7 @@
 9728575,43771933,24112403,Cinturón para herramientas,30.0,2,,
 9728790,43772851,25172504,Neumáticos para camionetas o automóviles,118.0,5,,
 9728790,43772852,25172504,Neumáticos para camionetas o automóviles,73.0,5,,
-9729084,43774341,20111504,Equipo de perforación de pozos de agua,1.0,3,,
+9729084,43774341,20111504,Equipo de perforación de pozos de agua,1.0,3,1967905,19740000.0
 9730143,43784634,78101801,Servicios de transporte local en camión,1.0,2,,
 9730143,43784656,20111601,Maquinaria de perforación o excavación,1.0,2,,
 9730938,43784494,78111804,Servicios de taxi,1.0,3,,
@@ -11424,8 +11424,9 @@
 9731897,43789547,76111501,Servicios de limpieza de edificios,1.0,4,,
 9732419,43792290,43231512,Software de gestión de licencias,2.0,3,1652864,14200000.0
 9732419,43792291,43231512,Software de gestión de licencias,50.0,2,,
+9732587,43793126,72102303,Construcción de sistemas de fontanería o gasfitería,1.0,3,,
 9732859,43795177,20111601,Maquinaria de perforación o excavación,1.0,4,27842,18317880.0
-9733198,43796628,46191608,Sistema de apagado de incendios,1.0,3,,
+9733198,43796628,46191608,Sistema de apagado de incendios,1.0,3,2093379,5800000.0
 9733587,43798487,71101502,Sondeos de exploración y extracción de testigos,1.0,3,,
 9734036,43800798,20111504,Equipo de perforación de pozos de agua,1.0,1,,
 9734952,43805187,46171507,Barras de seguridad,7.0,8,,
@@ -11434,3 +11435,16 @@
 9735489,43807172,20111601,Maquinaria de perforación o excavación,1.0,3,,
 9735489,43807173,22101509,Retroexcavadoras,1.0,3,,
 9735771,43808457,24101601,Ascensores,1.0,1,,
+9736753,43812071,20102202,Maquinaria de carga de emulsión,60.0,1,,
+9738091,43817640,77121503,Servicios de protección de la contaminación del aire,30.0,2,,
+9738091,43817641,46182005,Máscaras o filtros de respirador o accesorios,30.0,2,,
+9738091,43817642,40161507,Membranas de filtro,30.0,2,,
+9738091,43817643,23151806,Filtros o ultrafiltros farmacéuticos,30.0,2,,
+9738091,43817644,41113637,Medidores de voltaje o corriente,30.0,2,,
+9738091,43817645,42294512,Protectores oculares o sus accesorios,30.0,2,,
+9738091,43817646,31211903,Equipo para protección,30.0,2,,
+9738091,43817647,46181504,Guantes protectores,30.0,2,,
+9738091,43817648,39111702,Lámparas portátiles,30.0,2,,
+9738091,43817649,39111702,Lámparas portátiles,30.0,5,,
+9738091,43817650,44103103,Tóner,40.0,2,,
+9738091,43817651,24112403,Cinturón para herramientas,30.0,2,,
