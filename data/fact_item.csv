@@ -11471,6 +11471,7 @@
 9729084,43774341,20111504,Equipo de perforación de pozos de agua,1.0,3,1967905,19740000.0
 9730143,43784634,78101801,Servicios de transporte local en camión,1.0,2,,
 9730143,43784656,20111601,Maquinaria de perforación o excavación,1.0,2,,
+9730450,43781914,20102002,Taladros de larga profundidad de martillo superior,1.0,5,,
 9730938,43784494,78111804,Servicios de taxi,1.0,3,,
 9731298,43786652,53111602,Zapatos de mujer,17.0,5,1079487,2703000.0
 9731298,43786653,53111601,Zapatos de hombre,53.0,5,1079487,8427000.0
@@ -11495,6 +11496,7 @@
 9733198,43796628,46191608,Sistema de apagado de incendios,1.0,3,2093379,5800000.0
 9733587,43798487,71101502,Sondeos de exploración y extracción de testigos,1.0,3,,
 9734036,43800798,20111504,Equipo de perforación de pozos de agua,1.0,1,,
+9734810,43804635,78102205,Servicio de mensajería,24.0,1,,
 9734952,43805187,46171507,Barras de seguridad,7.0,8,,
 9735489,43807168,22101619,Máquinas niveladoras,1.0,3,,
 9735489,43807169,78101801,Servicios de transporte local en camión,1.0,3,,
@@ -11506,6 +11508,8 @@
 9735490,43807184,22101619,Máquinas niveladoras,1.0,3,,
 9735771,43808457,24101601,Ascensores,1.0,1,,
 9736753,43812071,20102202,Maquinaria de carga de emulsión,60.0,1,,
+9737955,43817075,20111601,Maquinaria de perforación o excavación,1.0,2,,
+9737955,43817076,25102106,Cabeza tractora,1.0,2,,
 9738091,43817640,77121503,Servicios de protección de la contaminación del aire,30.0,2,,
 9738091,43817641,46182005,Máscaras o filtros de respirador o accesorios,30.0,2,,
 9738091,43817642,40161507,Membranas de filtro,30.0,2,,
@@ -11518,3 +11522,16 @@
 9738091,43817649,39111702,Lámparas portátiles,30.0,5,,
 9738091,43817650,44103103,Tóner,40.0,2,,
 9738091,43817651,24112403,Cinturón para herramientas,30.0,2,,
+9738752,43821125,45111801,Sistemas de control de medios,1.0,2,,
+9739367,43824118,24131501,Refrigerador y congelador combinado,1.0,3,,
+9739367,43824126,52151806,Ollas domésticas para cocer al vapor,1.0,3,,
+9739367,43824132,52141523,Hervidores y teteras,1.0,2,,
+9739367,43824142,20101708,Molino de cabillas,1.0,3,,
+9739367,43824145,52151808,Ollas a presión domésticas,1.0,3,,
+9739367,43824147,52141523,Hervidores y teteras,1.0,3,,
+9739367,43824151,52151806,Ollas domésticas para cocer al vapor,1.0,3,,
+9739367,43824154,52141523,Hervidores y teteras,2.0,3,,
+9739367,43824160,48101816,Saco de uso comercial para cuchillería,1.0,3,,
+9739367,43824163,52152007,Pocillos,20.0,3,,
+9739367,43824166,15111507,Gas ciudad,1.0,3,,
+9739367,43824172,52152101,Tazas de café o té domésticas,20.0,2,,
