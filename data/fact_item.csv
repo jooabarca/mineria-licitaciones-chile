@@ -11523,28 +11523,28 @@
 9738091,43817650,44103103,Tóner,40.0,2,,
 9738091,43817651,24112403,Cinturón para herramientas,30.0,2,,
 9738752,43821125,45111801,Sistemas de control de medios,1.0,2,,
-9739367,43824118,24131501,Refrigerador y congelador combinado,1.0,3,,
-9739367,43824126,52151806,Ollas domésticas para cocer al vapor,1.0,3,,
-9739367,43824132,52141523,Hervidores y teteras,1.0,2,,
-9739367,43824142,20101708,Molino de cabillas,1.0,3,,
-9739367,43824145,52151808,Ollas a presión domésticas,1.0,3,,
-9739367,43824147,52141523,Hervidores y teteras,1.0,3,,
-9739367,43824151,52151806,Ollas domésticas para cocer al vapor,1.0,3,,
-9739367,43824154,52141523,Hervidores y teteras,2.0,3,,
-9739367,43824160,48101816,Saco de uso comercial para cuchillería,1.0,3,,
-9739367,43824163,52152007,Pocillos,20.0,3,,
-9739367,43824166,15111507,Gas ciudad,1.0,3,,
-9739367,43824172,52152101,Tazas de café o té domésticas,20.0,2,,
+9739367,43824118,24131501,Refrigerador y congelador combinado,1.0,3,1806008,290000.0
+9739367,43824126,52151806,Ollas domésticas para cocer al vapor,1.0,3,1806008,155000.0
+9739367,43824132,52141523,Hervidores y teteras,1.0,2,1806008,39000.0
+9739367,43824142,20101708,Molino de cabillas,1.0,3,1806008,25000.0
+9739367,43824145,52151808,Ollas a presión domésticas,1.0,3,1806008,55000.0
+9739367,43824147,52141523,Hervidores y teteras,1.0,3,1806008,65000.0
+9739367,43824151,52151806,Ollas domésticas para cocer al vapor,1.0,3,1806008,79000.0
+9739367,43824154,52141523,Hervidores y teteras,2.0,3,1806008,100000.0
+9739367,43824160,48101816,Saco de uso comercial para cuchillería,1.0,3,1806008,23000.0
+9739367,43824163,52152007,Pocillos,20.0,3,1806008,19800.0
+9739367,43824166,15111507,Gas ciudad,1.0,3,1806008,99990.0
+9739367,43824172,52152101,Tazas de café o té domésticas,20.0,2,1806008,60000.0
 9739718,43824977,20111709,Kits de accesorios o herramientas de perforación de pozos,1.0,2,,
 9739718,43824978,47101514,Equipo de depuración de agua,1.0,2,,
 9739718,43824979,40151721,Piezas de repuesto de la bomba de agua,1.0,2,,
 9740321,43827725,43231512,Software de gestión de licencias,2.0,2,,
-9740389,43828126,43233415,Software de copias de seguridad o archivado,1.0,2,,
-9740389,43828958,43232309,Software de búsqueda o recuperación de información,1.0,1,,
+9740389,43828126,43233415,Software de copias de seguridad o archivado,1.0,2,55140,5390175.0
+9740389,43828958,43232309,Software de búsqueda o recuperación de información,1.0,1,31448,3825967.0
 9740389,43828959,43232309,Software de búsqueda o recuperación de información,1.0,1,,
-9740389,43828961,43233204,Software de equipos de red privada virtual (VPN) o de seguridad de red,1.0,2,,
-9740389,43828963,43233501,Software de correo electrónico,6.0,1,,
-9740389,43828998,43231512,Software de gestión de licencias,1.0,2,,
-9740389,43829000,43231512,Software de gestión de licencias,5.0,1,,
+9740389,43828961,43233204,Software de equipos de red privada virtual (VPN) o de seguridad de red,1.0,2,55140,1450785.0
+9740389,43828963,43233501,Software de correo electrónico,6.0,1,1384726,276252.0
+9740389,43828998,43231512,Software de gestión de licencias,1.0,2,1384726,160800.0
+9740389,43829000,43231512,Software de gestión de licencias,5.0,1,59347,1373175.0
 9740915,43830780,26111601,Generadores diesel,1.0,12,,
 9741532,43833147,43231512,Software de gestión de licencias,1.0,3,,
