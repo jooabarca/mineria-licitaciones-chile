@@ -11524,7 +11524,7 @@
 9738091,43817649,39111702,Lámparas portátiles,30.0,5,,
 9738091,43817650,44103103,Tóner,40.0,2,,
 9738091,43817651,24112403,Cinturón para herramientas,30.0,2,,
-9738752,43821125,45111801,Sistemas de control de medios,1.0,2,,
+9738752,43821125,45111801,Sistemas de control de medios,1.0,2,28018,2280000.0
 9739367,43824118,24131501,Refrigerador y congelador combinado,1.0,3,1806008,290000.0
 9739367,43824126,52151806,Ollas domésticas para cocer al vapor,1.0,3,1806008,155000.0
 9739367,43824132,52141523,Hervidores y teteras,1.0,2,1806008,39000.0
@@ -11553,7 +11553,19 @@
 9741312,43832384,20111601,Maquinaria de perforación o excavación,1.0,6,,
 9741532,43833147,43231512,Software de gestión de licencias,1.0,3,1681756,11936842.0
 9742587,43837760,24101601,Ascensores,1.0,2,,
+9742829,43839322,20111601,Maquinaria de perforación o excavación,10.0,2,27842,741890.0
+9742829,43839325,20111601,Maquinaria de perforación o excavación,10.0,2,27842,336950.0
+9742829,43839328,20111601,Maquinaria de perforación o excavación,4.0,2,27842,399844.0
+9742829,43839330,20111601,Maquinaria de perforación o excavación,62.0,2,27842,34286.0
+9742829,43839331,20111601,Maquinaria de perforación o excavación,72.0,2,27842,20664.0
+9742829,43839342,20111601,Maquinaria de perforación o excavación,72.0,2,27842,43056.0
+9742829,43839346,20111601,Maquinaria de perforación o excavación,8.0,2,27842,5816.0
+9743688,43842189,43231511,Software de sistema experto,1.0,1,,
+9743731,43842298,53101802,Abrigos y chaquetas para hombre,148.0,13,,
+9743731,43842299,53101804,Abrigos y chaquetas para mujer,32.0,13,,
 9743900,43842748,24101510,Camión volcador,1.0,3,,
 9743900,43842749,20111601,Maquinaria de perforación o excavación,1.0,4,,
 9743900,43842750,20111601,Maquinaria de perforación o excavación,1.0,5,88757,7081680.6666667
 9743900,43842751,20111601,Maquinaria de perforación o excavación,1.0,5,,
+9744198,43843896,78101801,Servicios de transporte local en camión,1.0,1,,
+9744198,43843897,20111601,Maquinaria de perforación o excavación,1.0,1,,
