@@ -11114,7 +11114,7 @@
 9724790,43754513,84131501,Seguros de edificios o de su contenido,18.0,3,,
 9724790,43754514,84131506,Servicios de reaseguros,18.0,3,,
 9724825,43754734,72101601,Instalación o reparación de techos,1.0,8,2089720,3150000.0
-9725042,43755566,92101501,Servicios de vigilancia,1.0,1,,
+9725042,43755566,92101501,Servicios de vigilancia,1.0,1,1625837,93580034.0
 9725255,43756100,23153502,Reparación de zona de pintura,1.0,8,1904982,21336500.0
 9725454,43756869,72101607,Instalación o reparación de paredes,1.0,3,1945832,24000001.0
 9725485,43757709,55101524,Libros de referencias para bibliotecas,1.0,5,1527978,13335.0
@@ -11510,6 +11510,7 @@
 9735490,43807184,22101619,Máquinas niveladoras,1.0,3,,
 9735771,43808457,24101601,Ascensores,1.0,1,,
 9736753,43812071,20102202,Maquinaria de carga de emulsión,60.0,1,,
+9736994,43819969,20111504,Equipo de perforación de pozos de agua,1.0,1,,
 9737955,43817075,20111601,Maquinaria de perforación o excavación,1.0,2,,
 9737955,43817076,25102106,Cabeza tractora,1.0,2,,
 9738091,43817640,77121503,Servicios de protección de la contaminación del aire,30.0,2,,
@@ -11549,10 +11550,12 @@
 9740389,43828963,43233501,Software de correo electrónico,6.0,1,1384726,276252.0
 9740389,43828998,43231512,Software de gestión de licencias,1.0,2,1384726,160800.0
 9740389,43829000,43231512,Software de gestión de licencias,5.0,1,59347,1373175.0
-9740915,43830780,26111601,Generadores diesel,1.0,12,,
+9740915,43830780,26111601,Generadores diesel,1.0,12,1690095,27500000.0
 9741312,43832384,20111601,Maquinaria de perforación o excavación,1.0,6,,
 9741532,43833147,43231512,Software de gestión de licencias,1.0,3,1681756,11936842.0
+9742087,43835397,78111502,"Viajes en aviones comerciales, pasajes aéreos",1.0,10,,
 9742587,43837760,24101601,Ascensores,1.0,2,,
+9742823,43838746,43231512,Software de gestión de licencias,1.0,1,,
 9742829,43839322,20111601,Maquinaria de perforación o excavación,10.0,2,27842,741890.0
 9742829,43839325,20111601,Maquinaria de perforación o excavación,10.0,2,27842,336950.0
 9742829,43839328,20111601,Maquinaria de perforación o excavación,4.0,2,27842,399844.0
@@ -11560,7 +11563,27 @@
 9742829,43839331,20111601,Maquinaria de perforación o excavación,72.0,2,27842,20664.0
 9742829,43839342,20111601,Maquinaria de perforación o excavación,72.0,2,27842,43056.0
 9742829,43839346,20111601,Maquinaria de perforación o excavación,8.0,2,27842,5816.0
-9743688,43842189,43231511,Software de sistema experto,1.0,1,,
+9742974,43839378,27111515,Taladro de mano o empuje,1.0,5,,
+9742974,43839379,39111505,Iluminación empotrada,1.0,4,,
+9742974,43839380,20111614,Brocas para perforadoras industriales,1.0,5,,
+9742974,43839381,39121402,Enchufes eléctricos,20.0,6,,
+9742974,43839382,39121506,Interruptores automáticos por caída de presión,20.0,6,,
+9742974,43839383,30102505,Chapa de acero inoxidable,12.0,5,,
+9742974,43839384,30102505,Chapa de acero inoxidable,12.0,4,,
+9742974,43839385,31162309,Estantes de montaje,40.0,5,,
+9742974,43839386,30102212,Plancha de cinc,3.0,5,,
+9742974,43839387,30102505,Chapa de acero inoxidable,20.0,5,,
+9742974,43839388,31162309,Estantes de montaje,20.0,5,,
+9742974,43839389,30161602,Paneles para techos,50.0,5,,
+9743282,43840480,20102302,Vagones grúa,1.0,2,,
+9743282,43840481,22101713,Brazo de retroexcavadora o secciones del brazo,1.0,2,,
+9743282,43840482,22101802,Plataforma elevadora,1.0,2,,
+9743282,43840483,22101713,Brazo de retroexcavadora o secciones del brazo,1.0,2,,
+9743282,43840484,24101510,Camión volcador,1.0,2,,
+9743282,43840485,26111601,Generadores diesel,1.0,2,,
+9743282,43840486,25102106,Cabeza tractora,1.0,2,,
+9743282,43840672,23231301,Rodillo alimentador,1.0,2,,
+9743688,43842189,43231511,Software de sistema experto,1.0,1,1265474,
 9743731,43842298,53101802,Abrigos y chaquetas para hombre,148.0,13,,
 9743731,43842299,53101804,Abrigos y chaquetas para mujer,32.0,13,,
 9743900,43842748,24101510,Camión volcador,1.0,3,,
@@ -11569,3 +11592,4 @@
 9743900,43842751,20111601,Maquinaria de perforación o excavación,1.0,5,,
 9744198,43843896,78101801,Servicios de transporte local en camión,1.0,1,,
 9744198,43843897,20111601,Maquinaria de perforación o excavación,1.0,1,,
+9744985,43847430,20102202,Maquinaria de carga de emulsión,60.0,2,,
